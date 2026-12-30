@@ -1,0 +1,31 @@
+# Local state and workspaces
+/data/
+/projects/
+/sing-box/config.json
+/sing-box/config.json.*
+!/sing-box/config.example.json
+
+# Credentials and machine-specific overrides
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+ws-token
+ws-token.sha256
+compose.override.yml
+compose.override.yaml
+
+# Local copies, logs and databases
+*.bak
+*.before-*
+*.log
+*.sqlite*
+*.db
+*.tar.gz
+*.zip
+__pycache__/
